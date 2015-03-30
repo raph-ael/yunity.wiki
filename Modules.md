@@ -1,6 +1,9 @@
 # General
 ## Community
 ### User
+* has multiple locations
+* maybe has one location where he/she currently resides
+
 
 ### Message boards
 * Can be attached to another module

@@ -1,0 +1,75 @@
+#Foodsharing Circle
+##User
+* register/delete
+* specific Dashboard 
+* settings
+    * account
+    * privacy
+    * notifications
+    * activity overview
+* multiple locations
+* public profile
+    * photo
+    * status update
+    * infos
+    * trust-o-meter
+* access-rights 
+
+##Dashboard
+* activity feed
+    * sortable
+    * grouped by module
+* interactive notifications
+* short overview of appointments
+
+##trust
+* trust-o-meter
+* parameter
+    * positive/negative feedback
+    * activity
+* detail view 
+    * time line
+    * circle specific
+    * commentaries
+
+
+##project groups
+* created
+    * BOT of area
+* member
+    * different roles (admin,vizeadmin,member..)
+    * sphere of action
+* joining
+    * application
+    * open groups
+    * use existing parameters (Verstöße etc.)
+* public infos
+    * description
+    * statistic 
+* settings
+* events
+* to do list 
+* forum
+
+## area
+* created by orga
+* events
+* forum
+* hierarchy
+     * access rights inheritance
+     * members are automatic in greater areas
+* roles 
+     * BOT (foodsharing circle)
+* centre/pin on map
+* overview 
+     * fairteiler
+     * companies 
+     * member
+* blog posts
+* dashboard
+     * news
+     * statistics
+     * partial public 
+
+
+

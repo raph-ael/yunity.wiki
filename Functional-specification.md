@@ -22,7 +22,7 @@
 * interactive notifications
 * short overview of appointments
 
-##trust
+##Trust
 * trust-o-meter
 * parameter
     * positive/negative feedback
@@ -33,7 +33,7 @@
     * commentaries
 
 
-##project groups
+##Project groups
 * created
     * BOT of area
 * member
@@ -51,7 +51,7 @@
 * to do list 
 * forum
 
-## area
+##Area
 * created by orga
 * events
 * forum

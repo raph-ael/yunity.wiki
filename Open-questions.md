@@ -16,6 +16,7 @@
 ###Trust barometer
 * achievements
 * activity 
+* "growing plant" 
 
 ###calendar management
 * timetable

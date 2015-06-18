@@ -110,4 +110,13 @@
 * rating/commentary for pickup person
 * report (basket/pickup person/offerer)
 
-
+##Fairteiler
+* suggest(user)/accept(BOT)
+* subscribe -> status wall
+* cleaning schedule
+* message to team -> group chat user x <-> Team FT
+* team chat private
+* status wall + photo
+* description
+* status (active, inactive ,requires help)
+* integration in stuffcirle requires x (?)

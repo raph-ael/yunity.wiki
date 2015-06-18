@@ -1,28 +1,30 @@
-##Projects/Groups
+
+
+###Projects/Groups
 * difference ?
 * hierarchy
 * projects result from groups -> appointments -> attributes/Tags -> links between circles
 
-##access rights
+###access rights
 * circles -> roles
 * groups -> roles 
 
-##who owns the data after deletion
+###who owns the data after deletion
 
-##"likes" evaluation, approval (to shares)
+###"likes" evaluation, approval (to shares)
 
-##Trust barometer
-    * achievements
-    * activity 
+###Trust barometer
+* achievements
+* activity 
 
-##calendar management
-    * timetable
-         * for events
-         * for other things
-##Notifications
-    * location based
+###calendar management
+* timetable
+     * for events
+     * for other things
+###Notifications
+* location based
 
-##Items
-    * physical\permanent
-    * owner -> wants it back at sometime
+###Items
+* physical\permanent
+* owner -> wants it back at sometime
 

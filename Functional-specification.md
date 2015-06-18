@@ -69,7 +69,33 @@
 * dashboard
      * news
      * statistics
-     * partial public 
+     * partial public
 
+
+##Companies
+* create/join
+* manage team
+* create pick up times
+* roles 
+     * member
+     * on waiting list
+     * responsible member
+* communication
+     * team chat
+     * permanent infos
+     * status
+     * public infos
+* map
+     * specific for different roles
+* URL
+     * to info page
+     * to map
+* report function
+     * team member/pick up
+* introduction pick ups
+     * suitable
+     * show possible appointments
+
+ 
 
 

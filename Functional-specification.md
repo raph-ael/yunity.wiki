@@ -97,5 +97,17 @@
      * show possible appointments
 
  
+##Food basket
+* create/edit/delete
+    * location
+    * amount
+    * photo
+* user can request one
+* owner can accept request
+    * predefined text with location and time info
+* categories (vegan,vegetarian...)
+* display duration
+* rating/commentary for pickup person
+* report (basket/pickup person/offerer)
 
 
